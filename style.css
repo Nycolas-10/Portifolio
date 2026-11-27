@@ -1,0 +1,93 @@
+
+body {
+    background: #f8f9fa;
+}
+
+.hero {
+    padding: 60px 0;
+}
+
+.card {
+    margin-bottom: 20px;
+}
+
+footer {
+    margin-top: 40px;
+    padding: 20px;
+    background: #212529;
+    color: white;
+}
+
+
+.sobre {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+
+.foto img {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+}
+
+@media (max-width: 768px) {
+    .sobre {
+        flex-direction: column-reverse;
+        align-items: center;
+        text-align: center;
+    }
+
+    .foto img {
+        width: 180px;
+        height: 180px;
+    }
+}
+
+
+footer {
+    width: 100%;
+    margin-top: auto;
+    padding: 20px 0;
+    background: #212529;
+    color: white;
+}
+
+html, body {
+    min-height: 100%;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+body > .container.py-4 {
+    flex: 1;
+}
+
+body.pagina-inicial {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.pagina-inicial main.container {
+    flex: 1;
+    width: 100%;
+}
+
+
+.pagina-inicial footer {
+    width: 100%;
+    margin-top: auto;
+    padding: 20px 0;
+    background: #212529;
+    color: white;
+    flex-shrink: 0;
+}
