@@ -40,7 +40,7 @@ O formulário utiliza o **FormSubmit** para encaminhar as mensagens para `ts2nyc
 ## 3. Como executar o projeto
 
 1. Extraia a pasta do projeto.
-2. Abra a pasta `PortfolioWebCompleto` no Visual Studio Code ou em outro editor.
+2. Abra a pasta `Portfolio` no Visual Studio Code ou em outro editor.
 3. Execute o projeto por um servidor local, por exemplo, com a extensão **Live Server** do Visual Studio Code.
 4. Abra o endereço local apresentado pelo servidor, normalmente `http://127.0.0.1:5500/` ou `http://localhost:5500/`, seguido de `index.html`.
 
